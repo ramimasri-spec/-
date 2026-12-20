@@ -1,0 +1,6 @@
+{
+  "name": "مسار الوطني",
+  "description": "مخطط دراسة ومتابعة التحضير للامتحان الوطني السوري للطب: الأقسام السريرية، الدورات السابقة، MedBoss، إحصائيات الإنجاز اليومي، والاختبارات التجريبية حتى 15-12-2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
